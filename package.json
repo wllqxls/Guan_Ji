@@ -1,0 +1,28 @@
+{
+  "name": "guan-ji",
+  "version": "0.1.0",
+  "description": "Offline Windows shutdown timer desktop app.",
+  "main": "src/main.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder --win nsis"
+  },
+  "build": {
+    "appId": "local.guanji.shutdown-timer",
+    "productName": "软软关机计时器",
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": "nsis"
+    }
+  },
+  "devDependencies": {
+    "electron": "^31.7.7",
+    "electron-builder": "^24.13.3"
+  }
+}

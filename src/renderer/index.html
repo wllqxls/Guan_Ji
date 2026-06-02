@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>软软关机计时器</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="app-header">
+        <div>
+          <p class="eyebrow">本地离线工具</p>
+          <h1>软软关机计时器</h1>
+        </div>
+        <div class="power-mark" aria-hidden="true">⏻</div>
+      </header>
+
+      <nav class="mode-tabs" aria-label="关机模式">
+        <button class="mode-tab" type="button" data-mode="countdown">倒计时关机</button>
+        <button class="mode-tab" type="button" data-mode="fixed">固定时间关机</button>
+      </nav>
+
+      <section class="timer-panel" aria-live="polite">
+        <div id="timerEditor" class="timer-editor"></div>
+        <p id="estimateText" class="estimate-text"></p>
+      </section>
+
+      <section class="actions">
+        <button id="startButton" class="primary-button" type="button">开始计划</button>
+        <button id="cancelButton" class="danger-button" type="button" disabled>取消关机</button>
+      </section>
+
+      <p id="statusText" class="status-text">调整时间不会自动关机，点击开始后才会创建计划。</p>
+    </main>
+
+    <script src="./renderer.js"></script>
+  </body>
+</html>
